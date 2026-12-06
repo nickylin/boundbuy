@@ -1,0 +1,1 @@
+{"description":"The purchase agent that never crosses the line — an open authorization boundary layer for AI agents that spend money.","keywords":["ai-agent","authorization","spending-limits","human-in-the-loop","agent-safety"],"license":"MIT","main":"src/index.ts","name":"boundbuy","scripts":{"test":"node --test test/*.test.ts"},"type":"module","version":"0.1.0"}
